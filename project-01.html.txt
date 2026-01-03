@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مشروع 01</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="project-page">
+  <a href="index.html" class="back">← رجوع</a>
+
+  <h1>مشروع 01 – تصميم هوية</h1>
+
+  <p class="desc">
+    هنا تكتب شرح المشروع: الفكرة، شنو سويت، الأدوات، والنتيجة.
+  </p>
+
+  <div class="project-gallery">
+    <img src="images/project1-1.jpg">
+    <img src="images/project1-2.jpg">
+  </div>
+</section>
+
+</body>
+</html>
